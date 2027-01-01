@@ -1,0 +1,33 @@
+name: Feature Request
+description: Suggest a new PostgreSQL workflow, UI polish, or integration
+title: "[Feature] "
+labels: ["feature-request"]
+body:
+  - type: dropdown
+    id: area
+    attributes:
+      label: Area
+      options:
+        - SQL Editor & Grid
+        - Visual EXPLAIN & Query Tuning
+        - Schema / Zero-Downtime Migrations
+        - Cross-DB Migration (Oracle / SQL Server / MySQL)
+        - Internals / Monitoring / Recorder
+        - CLI & Local MCP Server
+        - Cloud Providers (Neon / Supabase / PlanetScale / RDS)
+        - Windows / Linux Beta
+        - Other
+    validations:
+      required: true
+  - type: textarea
+    id: problem
+    attributes:
+      label: What problem or workflow would this solve?
+      description: Describe what you're trying to do in PostgreSQL today and where the friction is.
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposed Solution (optional)
+      description: How would you like Tuskmate to handle this?
