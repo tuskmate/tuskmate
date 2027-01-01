@@ -1,0 +1,52 @@
+name: macOS Bug Report
+description: Report a bug or crash in the Swift-native macOS app
+title: "[macOS] "
+labels: ["bug", "macos"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for reporting a bug in Tuskmate for macOS! **Please do not include database passwords, SSH keys, license keys, or confidential table rows.**
+  - type: input
+    id: tuskmate_version
+    attributes:
+      label: Tuskmate Version
+      placeholder: "e.g. 1.0.0 (Build 1)"
+    validations:
+      required: true
+  - type: input
+    id: macos_version
+    attributes:
+      label: macOS Version & Hardware
+      placeholder: "e.g. macOS 15.3 · Apple M3 Pro"
+    validations:
+      required: true
+  - type: input
+    id: pg_version
+    attributes:
+      label: PostgreSQL Version & Host
+      placeholder: "e.g. PostgreSQL 17.2 (local / RDS / Neon / Supabase)"
+    validations:
+      required: true
+  - type: textarea
+    id: description
+    attributes:
+      label: What happened?
+      description: Clear description of the bug and what you expected instead.
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to Reproduce
+      placeholder: |
+        1. Connect to...
+        2. Open table / run query...
+        3. Click...
+    validations:
+      required: true
+  - type: textarea
+    id: screenshots
+    attributes:
+      label: Screenshots or Redacted Logs (optional)
+      description: Drag and drop screenshots or paste redacted error messages.
