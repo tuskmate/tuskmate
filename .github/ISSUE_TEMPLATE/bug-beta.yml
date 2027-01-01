@@ -1,0 +1,56 @@
+name: Windows / Linux Beta Bug Report
+description: Report a bug or UI issue in the Windows or Linux Beta edition
+title: "[Beta] "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for testing the Tuskmate Windows / Linux Beta! **Please do not include database passwords, SSH keys, license keys, or confidential table rows.**
+  - type: dropdown
+    id: platform
+    attributes:
+      label: Platform
+      options:
+        - Windows (x64 Beta)
+        - Linux (AppImage / .deb / Arch Beta)
+    validations:
+      required: true
+  - type: input
+    id: os_version
+    attributes:
+      label: OS / Distro Version
+      placeholder: "e.g. Windows 11 24H2 or Ubuntu 24.04 LTS (Wayland/X11)"
+    validations:
+      required: true
+  - type: input
+    id: tuskmate_version
+    attributes:
+      label: Tuskmate Beta Version
+      placeholder: "e.g. 1.0.0-beta.1"
+    validations:
+      required: true
+  - type: input
+    id: pg_version
+    attributes:
+      label: PostgreSQL Version
+      placeholder: "e.g. PostgreSQL 17.2"
+    validations:
+      required: true
+  - type: textarea
+    id: description
+    attributes:
+      label: What happened?
+      description: Describe the issue and what you expected instead.
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to Reproduce
+      placeholder: |
+        1. Launch Tuskmate Beta...
+        2. Connect to...
+        3. ...
+    validations:
+      required: true
